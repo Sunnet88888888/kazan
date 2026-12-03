@@ -1,0 +1,12 @@
+.env
+*-secrets.txt
+gigachat.jpg
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+uploads/
+playwright-report/
+test-results/
+.DS_Store
